@@ -2181,7 +2181,7 @@ vapoursynth-libs.x86_64
 vazirmatn-vf-fonts.noarch
 vid.stab.x86_64
 vim-ansible.noarch
-vim-common.x86_64
+vim-common.noarch
 vim-data.noarch
 vim-enhanced.x86_64
 vim-filesystem.noarch
