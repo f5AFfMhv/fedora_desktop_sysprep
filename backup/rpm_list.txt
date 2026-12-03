@@ -206,7 +206,7 @@ cockpit-networkmanager.noarch
 cockpit-storaged.noarch
 cockpit-system.noarch
 cockpit-ws.x86_64
-cockpit-ws-selinux.x86_64
+cockpit-ws-selinux.noarch
 codec2.x86_64
 color-filesystem.noarch
 colord.x86_64
@@ -2100,7 +2100,7 @@ system-config-printer-libs.noarch
 system-config-printer-udev.x86_64
 systemd.x86_64
 systemd-container.x86_64
-systemd-import-keys.noarch
+systemd-import-keys.x86_64
 systemd-libs.x86_64
 systemd-networkd.x86_64
 systemd-pam.x86_64
