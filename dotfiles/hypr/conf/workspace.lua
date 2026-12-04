@@ -65,14 +65,14 @@ hl.window_rule({
 
 hl.window_rule({
     match = {
-        class = "chrome-memos.home.lab__-Default",
+        class = "^(.*\\.)?chrome-memos\\.home\\.lab__-Default$",
         workspace = "special:memos",
     },
 })
 
 hl.window_rule({
     match = {
-        class = "chrome-memos.home.lab__-Default",
+        class = "^(.*\\.)?chrome-memos\\.home\\.lab__-Default$",
     },
     float = true,
     size = { 1500, 850 },
