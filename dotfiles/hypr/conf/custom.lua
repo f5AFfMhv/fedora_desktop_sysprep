@@ -70,6 +70,16 @@ hl.config({
     },
 })
 
+-- Blur the background behind open special workspaces
+-- (kept here so it applies whichever decoration preset is selected)
+hl.config({
+    decoration = {
+        blur = {
+            special = true,
+        },
+    },
+})
+
 -- Set cursor
 hl.on("hyprland.start", function()
     hl.exec_cmd("hyprctl setcursor Adwaita 24")

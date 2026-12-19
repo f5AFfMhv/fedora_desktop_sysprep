@@ -1767,6 +1767,7 @@ python3-gobject-base.x86_64
 python3-gstreamer1.x86_64
 python3-hawkey.x86_64
 python3-html2text.noarch
+python3-html5lib.noarch
 python3-humanize.noarch
 python3-i3ipc.noarch
 python3-idna.noarch
@@ -1854,6 +1855,7 @@ python3-urllib3.noarch
 python3-urllib3+socks.noarch
 python3-wcmatch.noarch
 python3-wcwidth.x86_64
+python3-webencodings.noarch
 python3-websockets.x86_64
 python3-wheel.noarch
 python3-xkbregistry.x86_64
