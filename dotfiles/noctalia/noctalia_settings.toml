@@ -103,6 +103,7 @@ blur_intensity = 0.0
 blurred_desktop = false
 fingerprint = false
 tint_intensity = 0.0
+transition = [ "crt" ]
 
 [lockscreen_widgets]
 enabled = true
@@ -358,7 +359,7 @@ wallpaper_scheme = "muted"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "gtk3", "gtk4", "hyprland", "qt" ]
-    community_ids = [ "zen-browser", "obsidian", "vscode", "fastfetch", "hyprtoolkit", "bat" ]
+    community_ids = [ "zen-browser", "vscode", "fastfetch", "hyprtoolkit", "bat" ]
 
 [wallpaper]
 directory = "/home/mj/Pictures/Images/wallpapers"
