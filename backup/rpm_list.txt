@@ -2123,7 +2123,7 @@ tesseract-langpack-eng.noarch
 tesseract-libs.x86_64
 tesseract-tessdata-doc.noarch
 texlive-lib.x86_64
-thrift.x86_64
+thrift0.25.x86_64
 time.x86_64
 tinysparql.x86_64
 tinyxml2.x86_64
