@@ -32,8 +32,9 @@ hl.env("CLUTTER_BACKEND", "wayland")
 hl.env("MOZ_ENABLE_WAYLAND", 1)
 
 -- Set the cursor size for xcursor
-hl.env("XCURSOR_SIZE", 24)
-hl.env("HYPRCURSOR_SIZE", 24)
+hl.env("XCURSOR_THEME", "Qogir-cursors")
+hl.env("XCURSOR_SIZE", 25)
+hl.env("HYPRCURSOR_SIZE", 25)
 
 -- Ozone
 hl.env("OZONE_PLATFORM", "wayland")
@@ -82,5 +83,5 @@ hl.config({
 
 -- Set cursor
 hl.on("hyprland.start", function()
-    hl.exec_cmd("hyprctl setcursor Adwaita 24")
+    hl.exec_cmd("hyprctl setcursor Qogir-cursors 25")
 end)
