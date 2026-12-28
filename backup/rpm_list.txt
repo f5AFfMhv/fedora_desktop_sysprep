@@ -712,6 +712,7 @@ hunspell-en-GB.noarch
 hunspell-en-US.noarch
 hunspell-filesystem.x86_64
 hwdata.noarch
+hwinfo-libs.x86_64
 hwloc-libs.x86_64
 hyperv-daemons.x86_64
 hyperv-daemons-license.noarch
@@ -1300,6 +1301,7 @@ libwbclient.x86_64
 libwebp.x86_64
 libwmf-lite.x86_64
 libwsman1.x86_64
+libx86emu.x86_64
 libxcb.x86_64
 libxcrypt.x86_64
 libxcrypt-devel.x86_64
