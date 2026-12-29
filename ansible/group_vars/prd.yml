@@ -47,4 +47,5 @@ flatpaks:
   - org.fedoraproject.MediaWriter # Disk Imager
   - com.orcaslicer.OrcaSlicer
   - org.kde.elisa # Music player
-  - org.remmina.Remmina # Remote desktop client
+  - com.moonlight_stream.Moonlight # Desktop streaming
+  - io.github.nokse22.Exhibit # 3D model viewer
